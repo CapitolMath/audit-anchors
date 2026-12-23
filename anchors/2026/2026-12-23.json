@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-23",
+  "root": "b65486c70c42a0096f3aaaa97d2575c907c462b9dfe65c8858922cb2613dc673",
+  "chains": 5,
+  "tree": "rfc6962-sha256",
+  "leaf": "capitolmath-audit-anchor-v1",
+  "made_at": "2026-12-23T00:05:03.694Z"
+}
